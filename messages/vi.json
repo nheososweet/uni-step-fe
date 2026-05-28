@@ -1,0 +1,37 @@
+{
+  "common": {
+    "back": "Quay lại",
+    "loading": "Đang tải...",
+    "noData": "Không có dữ liệu",
+    "save": "Lưu",
+    "cancel": "Hủy",
+    "delete": "Xóa",
+    "edit": "Sửa",
+    "create": "Tạo mới",
+    "confirm": "Xác nhận",
+    "search": "Tìm kiếm",
+    "filter": "Lọc",
+    "reset": "Đặt lại"
+  },
+  "nav": {
+    "dashboard": "Dashboard",
+    "users": "Người dùng",
+    "about": "Giới thiệu",
+    "home": "Trang chủ"
+  },
+  "table": {
+    "noData": "Không có dữ liệu",
+    "rowsPerPage": "Dòng mỗi trang",
+    "page": "Trang",
+    "of": "trong",
+    "showing": "Hiển thị {from}–{to} trong {total} kết quả"
+  },
+  "auth": {
+    "login": "Đăng nhập",
+    "logout": "Đăng xuất",
+    "register": "Đăng ký",
+    "email": "Email",
+    "password": "Mật khẩu",
+    "forgotPassword": "Quên mật khẩu?"
+  }
+}
